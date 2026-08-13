@@ -1,0 +1,464 @@
+<title>AI Expense Tracker Privacy Policy</title>
+<style>
+  :root {
+    --bg: #F7F7FB;
+    --surface: #FFFFFF;
+    --surface-raised: #FFFFFF;
+    --text: #1A1A2E;
+    --text-secondary: #5B5B72;
+    --text-muted: #8B8B9E;
+    --border: #E7E5F0;
+    --border-strong: #D8D5E8;
+    --accent: #6C5CE7;
+    --accent-strong: #5541D6;
+    --accent-soft: #EDE9FE;
+    --shadow: 0 1px 2px rgba(26,26,46,0.04), 0 8px 24px rgba(26,26,46,0.05);
+    --serif: ui-serif, Georgia, "Iowan Old Style", "Palatino Linotype", Cambria, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #131320;
+      --surface: #1B1B2B;
+      --surface-raised: #212134;
+      --text: #F1F0F9;
+      --text-secondary: #B4B3C9;
+      --text-muted: #83839C;
+      --border: #2E2E45;
+      --border-strong: #3B3B57;
+      --accent: #A99BFF;
+      --accent-strong: #C1B6FF;
+      --accent-soft: #2A2447;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #131320;
+    --surface: #1B1B2B;
+    --surface-raised: #212134;
+    --text: #F1F0F9;
+    --text-secondary: #B4B3C9;
+    --text-muted: #83839C;
+    --border: #2E2E45;
+    --border-strong: #3B3B57;
+    --accent: #A99BFF;
+    --accent-strong: #C1B6FF;
+    --accent-soft: #2A2447;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  /* ---------- Header ---------- */
+
+  .mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    background: linear-gradient(180deg, var(--accent) 0%, var(--accent-strong) 100%);
+    margin-bottom: 24px;
+  }
+  .mark svg { width: 22px; height: 22px; }
+
+  .eyebrow {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(32px, 5vw, 44px);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    color: var(--text);
+  }
+
+  .subtitle {
+    font-size: 17px;
+    color: var(--text-secondary);
+    max-width: 54ch;
+    margin: 0 0 6px;
+  }
+
+  .meta {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin: 18px 0 0;
+  }
+
+  /* ---------- Short version callout ---------- */
+
+  .tldr {
+    margin: 40px 0 48px;
+    padding: 24px 28px;
+    background: var(--accent-soft);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+  }
+  .tldr .eyebrow { margin-bottom: 8px; }
+  .tldr p {
+    margin: 0;
+    font-size: 16px;
+    color: var(--text);
+  }
+  .tldr p + p { margin-top: 12px; }
+  .tldr strong { color: var(--text); }
+
+  /* ---------- TOC ---------- */
+
+  nav.toc {
+    margin: 0 0 56px;
+    padding: 20px 24px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+  nav.toc h2 {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0 0 12px;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 28px;
+  }
+  nav.toc li { break-inside: avoid; margin-bottom: 8px; }
+  nav.toc a {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: block;
+    padding: 2px 0;
+  }
+  nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); }
+  nav.toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  nav.toc .num {
+    font-variant-numeric: tabular-nums;
+    color: var(--text-muted);
+    margin-right: 8px;
+  }
+
+  /* ---------- Sections ---------- */
+
+  section {
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+  }
+  section:first-of-type { border-top: none; }
+
+  section h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    font-family: var(--serif);
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    margin: 0 0 16px;
+    scroll-margin-top: 24px;
+    color: var(--text);
+  }
+  section h2 .num {
+    font-family: var(--sans);
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    width: 26px;
+    height: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  section p, section li {
+    font-size: 16px;
+    color: var(--text-secondary);
+    max-width: 65ch;
+  }
+  section p { margin: 0 0 14px; }
+  section p:last-child { margin-bottom: 0; }
+  section strong { color: var(--text); font-weight: 600; }
+
+  section ul {
+    margin: 0 0 14px;
+    padding-left: 0;
+    list-style: none;
+  }
+  section ul li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+  }
+  section ul li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 9px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  section ul li:last-child { margin-bottom: 0; }
+
+  .field-table {
+    width: 100%;
+    overflow-x: auto;
+    margin: 4px 0 16px;
+  }
+  .field-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+  }
+  .field-table th, .field-table td {
+    text-align: left;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .field-table th {
+    background: var(--surface-raised);
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 12.5px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .field-table td { color: var(--text-secondary); }
+  .field-table td:first-child { color: var(--text); font-weight: 600; white-space: nowrap; }
+
+  .never-box {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 16px 18px;
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    background: var(--surface);
+    margin: 4px 0 16px;
+  }
+  .never-box .glyph {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    color: var(--accent);
+    margin-top: 1px;
+  }
+  .never-box p { margin: 0; color: var(--text); font-size: 15px; }
+
+  a { color: var(--accent); }
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.92em;
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    padding: 1px 6px;
+    border-radius: 5px;
+    color: var(--text);
+  }
+
+  section:last-of-type { padding-bottom: 8px; }
+
+  /* ---------- Footer ---------- */
+
+  footer {
+    margin-top: 56px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  footer p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  footer a {
+    font-size: 13.5px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 560px) {
+    nav.toc ol { columns: 1; }
+    .page { padding: 40px 18px 72px; }
+  }
+</style>
+
+<div class="page">
+
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="8" y="3" width="8" height="11" rx="4" fill="#fff"/>
+      <path d="M6 11.5c0 3.31 2.69 6 6 6s6-2.69 6-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="12" y1="17.5" x2="12" y2="20.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="9.3" y1="20.5" x2="14.7" y2="20.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <p class="eyebrow">Legal · AI Expense Tracker</p>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">The short story: there's no server. Your financial data stays on your phone unless you personally choose to send it somewhere.</p>
+  <p class="meta">Effective and last updated: August 13, 2026</p>
+
+  <div class="tldr">
+    <p class="eyebrow" style="margin-bottom:8px;">The short version</p>
+    <p><strong>AI Expense Tracker has no backend.</strong> Every transaction, category, note, and person you track is stored only in local storage on your own device. We — the developer — never receive it, never see it, and have no server it could sit on.</p>
+    <p>The <strong>only</strong> way your data ever leaves your phone is if you tap <strong>Export Data</strong> in Settings and choose where to send the backup file yourself. Nothing is collected, transmitted, or shared automatically.</p>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>On this page</h2>
+    <ol>
+      <li><a href="#collect"><span class="num">01</span>Information we collect</a></li>
+      <li><a href="#storage"><span class="num">02</span>How your data is stored</a></li>
+      <li><a href="#voice"><span class="num">03</span>Voice input &amp; the mic</a></li>
+      <li><a href="#parsing"><span class="num">04</span>On-device AI parsing</a></li>
+      <li><a href="#export"><span class="num">05</span>Exporting &amp; sharing backups</a></li>
+      <li><a href="#permissions"><span class="num">06</span>App permissions</a></li>
+      <li><a href="#third-parties"><span class="num">07</span>Third parties &amp; analytics</a></li>
+      <li><a href="#retention"><span class="num">08</span>Data retention &amp; deletion</a></li>
+      <li><a href="#children"><span class="num">09</span>Children's privacy</a></li>
+      <li><a href="#changes"><span class="num">10</span>Changes to this policy</a></li>
+      <li><a href="#contact"><span class="num">11</span>Contact</a></li>
+    </ol>
+  </nav>
+
+  <section id="collect">
+    <h2><span class="num">01</span>Information we collect</h2>
+    <p><strong>We collect nothing.</strong> Not your name, not your email, not a device ID, not your location — nothing is gathered by the developer, because the app has no server to gather it on.</p>
+    <p>The data <em>you</em> enter into the app — expense and income amounts, categories, dates, notes, and the names of people you track debts with — is created and stored entirely on your own device. It's yours; we never receive a copy.</p>
+  </section>
+
+  <section id="storage">
+    <h2><span class="num">02</span>How your data is stored</h2>
+    <p>Everything you enter is saved using your device's local on-device storage (technically, <code>AsyncStorage</code>) — the same mechanism apps use to remember data between launches, sitting entirely inside your phone's app sandbox.</p>
+    <div class="field-table">
+      <table>
+        <tr><th>What's stored</th><th>Where</th><th>Who can access it</th></tr>
+        <tr><td>Transactions</td><td>On-device only</td><td>Only you, on this device</td></tr>
+        <tr><td>People / debt records</td><td>On-device only</td><td>Only you, on this device</td></tr>
+        <tr><td>App settings</td><td>On-device only</td><td>Only you, on this device</td></tr>
+      </table>
+    </div>
+    <p>No account or sign-in exists, because there's no server to sign in to.</p>
+  </section>
+
+  <section id="voice">
+    <h2><span class="num">03</span>Voice input &amp; the mic</h2>
+    <p>The app's "Speak" option is designed for voice entry, but in this version, on-device speech recognition isn't wired up yet — tapping it simply prompts you to type your entry instead.</p>
+    <div class="never-box">
+      <svg class="glyph" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4Z" stroke="currentColor" stroke-width="1.6"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3m-2.5 0h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="3" y1="21" x2="21" y2="3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <p>The app does not request microphone permission and does not record or transmit audio in this version. If real speech-to-text is added in a future update, this policy will be updated first, and it will describe exactly what's recorded and where it's processed.</p>
+    </div>
+  </section>
+
+  <section id="parsing">
+    <h2><span class="num">04</span>On-device AI parsing</h2>
+    <p>When you type something like <em>"Spent 200 on chai"</em>, the app understands it using a rule-based parser that runs entirely on your device. Your entry is never sent to an external AI service, cloud API, or any server to be interpreted — the parsing happens locally, the same way a calculator works locally.</p>
+  </section>
+
+  <section id="export">
+    <h2><span class="num">05</span>Exporting &amp; sharing backups</h2>
+    <p>Since nothing is backed up automatically, Settings includes an <strong>Export Data</strong> option: it builds a JSON file of your transactions and people, then hands it to your device's own share sheet — the same system menu any app uses to save a file to Google Drive, attach it to an email, or send it to Files.</p>
+    <p><strong>You choose the destination.</strong> The developer never receives this file, has no visibility into where you send it, and has no way to access it after it leaves your device. <strong>Import Data</strong> works the same way in reverse: it reads a backup file you pick and restores it, entirely on-device.</p>
+  </section>
+
+  <section id="permissions">
+    <h2><span class="num">06</span>App permissions</h2>
+    <p>The app requests a small number of standard Android permissions. Here's what each one is actually for:</p>
+    <div class="field-table">
+      <table>
+        <tr><th>Permission</th><th>What it's used for</th></tr>
+        <tr><td>Storage / files</td><td>Only when you tap Export or Import in Settings, to read or write the backup file you chose</td></tr>
+        <tr><td>Internet</td><td>Powers the app's Online/Offline status badge — checking connectivity does not send any of your data anywhere</td></tr>
+        <tr><td>Vibrate</td><td>Haptic feedback on taps and confirmations</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="third-parties">
+    <h2><span class="num">07</span>Third parties &amp; analytics</h2>
+    <p>The app includes:</p>
+    <ul>
+      <li>No analytics or usage tracking</li>
+      <li>No crash reporting services</li>
+      <li>No advertising or ad networks</li>
+      <li>No third-party SDKs that transmit your data anywhere</li>
+    </ul>
+    <p>There is nothing running in the background collecting information about how you use the app.</p>
+  </section>
+
+  <section id="retention">
+    <h2><span class="num">08</span>Data retention &amp; deletion</h2>
+    <p>Your data stays on your device for as long as you keep the app installed. You're in full control of it:</p>
+    <ul>
+      <li>Delete a single transaction or person at any time from within the app</li>
+      <li><strong>Reset to Sample Data</strong> in Settings clears everything you've entered and replaces it with the app's original sample data</li>
+      <li>Uninstalling the app deletes all of its local data permanently — unless you exported a backup first, there's no way to recover it, since nothing exists outside your device</li>
+    </ul>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">09</span>Children's privacy</h2>
+    <p>AI Expense Tracker isn't directed at children and isn't designed to appeal specifically to them. Since the app collects no data from anyone, it collects no data from children either.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">10</span>Changes to this policy</h2>
+    <p>If this policy changes — for example, if a future update adds a feature that changes how data is handled — the "last updated" date at the top of this page will change, and the update will be described here in plain language before it ships.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">11</span>Contact</h2>
+    <p>Questions about this policy or how the app works? Reach the developer directly:</p>
+    <p><a href="mailto:santkabirtech@gmail.com">santkabirtech@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>AI Expense Tracker — Privacy Policy</p>
+    <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+  </footer>
+
+</div>
