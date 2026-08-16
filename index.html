@@ -339,13 +339,15 @@
 
   <p class="eyebrow">Legal · AI Expense Tracker</p>
   <h1>Privacy Policy</h1>
-  <p class="subtitle">The short story: there's no server. Your financial data stays on your phone unless you personally choose to send it somewhere.</p>
-  <p class="meta">Effective and last updated: August 13, 2026</p>
+  <p class="subtitle">The short story: your transaction records stay on your phone. The text of an entry you ask the AI to interpret is sent off-device to be understood, then discarded — not stored by us.</p>
+  <p class="meta">Effective: August 16, 2026</p>
 
   <div class="tldr">
     <p class="eyebrow" style="margin-bottom:8px;">The short version</p>
-    <p><strong>AI Expense Tracker has no backend.</strong> Every transaction, category, note, and person you track is stored only in local storage on your own device. We — the developer — never receive it, never see it, and have no server it could sit on.</p>
-    <p>The <strong>only</strong> way your data ever leaves your phone is if you tap <strong>Export Data</strong> in Settings and choose where to send the backup file yourself. Nothing is collected, transmitted, or shared automatically.</p>
+    <p><strong>Your saved data never leaves your phone.</strong> Every transaction, category, note, and person you track is stored only in local storage on your own device. We — the developer — never receive a copy, never see it, and have no database it sits on.</p>
+    <p><strong>AI parsing is the one feature that sends data off-device.</strong> When you use Speak or Type to add an entry, the text of that entry (not your saved transaction history — just what you just typed or said) is sent to a small backend we run, which forwards it to Google's Gemini API to interpret it into an amount, category, etc. That backend doesn't store your entry text; it's used for that one request and discarded. You can skip this entirely by using <strong>Manual Entry</strong> instead, which never leaves your device.</p>
+    <p><strong>The Speak option uses your device's microphone directly, with your permission.</strong> It shows a live in-app mic animation while you talk. Your speech is processed using your phone's own speech-recognition service (typically Google's) to produce text — the app itself never stores or transmits the raw audio, only the resulting text, which then flows into AI parsing exactly like anything you'd typed. See <a href="#voice">section 3</a> for the full detail.</p>
+    <p>One more thing involves data leaving your phone, entirely under your control: tapping <strong>Export Data</strong> in Settings, where you choose the destination yourself. It isn't automatic, and the developer never receives it.</p>
   </div>
 
   <nav class="toc" aria-label="Table of contents">
@@ -354,21 +356,21 @@
       <li><a href="#collect"><span class="num">01</span>Information we collect</a></li>
       <li><a href="#storage"><span class="num">02</span>How your data is stored</a></li>
       <li><a href="#voice"><span class="num">03</span>Voice input &amp; the mic</a></li>
-      <li><a href="#parsing"><span class="num">04</span>On-device AI parsing</a></li>
+      <li><a href="#parsing"><span class="num">04</span>AI parsing</a></li>
       <li><a href="#export"><span class="num">05</span>Exporting &amp; sharing backups</a></li>
       <li><a href="#permissions"><span class="num">06</span>App permissions</a></li>
       <li><a href="#third-parties"><span class="num">07</span>Third parties &amp; analytics</a></li>
       <li><a href="#retention"><span class="num">08</span>Data retention &amp; deletion</a></li>
       <li><a href="#children"><span class="num">09</span>Children's privacy</a></li>
-      <li><a href="#changes"><span class="num">10</span>Changes to this policy</a></li>
-      <li><a href="#contact"><span class="num">11</span>Contact</a></li>
+      <li><a href="#contact"><span class="num">10</span>Contact</a></li>
     </ol>
   </nav>
 
   <section id="collect">
     <h2><span class="num">01</span>Information we collect</h2>
-    <p><strong>We collect nothing.</strong> Not your name, not your email, not a device ID, not your location — nothing is gathered by the developer, because the app has no server to gather it on.</p>
-    <p>The data <em>you</em> enter into the app — expense and income amounts, categories, dates, notes, and the names of people you track debts with — is created and stored entirely on your own device. It's yours; we never receive a copy.</p>
+    <p><strong>We don't collect anything that identifies you.</strong> Not your name, not your email, not a device ID, not your location — none of that is gathered or stored by the developer.</p>
+    <p>The data <em>you</em> enter into the app — expense and income amounts, categories, dates, notes, and the names of people you track debts with — is created and stored entirely on your own device. It's yours; we never receive a copy of your saved transaction history.</p>
+    <p>One thing does leave your device: when you use AI parsing to add an entry, the text of that single entry is sent to a backend we run so it can be interpreted (see <a href="#parsing">section 4</a> for exactly what that involves). That backend doesn't store it, and it isn't linked to any identifying information about you.</p>
   </section>
 
   <section id="storage">
@@ -382,21 +384,31 @@
         <tr><td>App settings</td><td>On-device only</td><td>Only you, on this device</td></tr>
       </table>
     </div>
-    <p>No account or sign-in exists, because there's no server to sign in to.</p>
+    <p>No account or sign-in exists anywhere in the app — nothing to register for, nothing to log into.</p>
   </section>
 
   <section id="voice">
     <h2><span class="num">03</span>Voice input &amp; the mic</h2>
-    <p>The app's "Speak" option is designed for voice entry, but in this version, on-device speech recognition isn't wired up yet — tapping it simply prompts you to type your entry instead.</p>
+    <p>Tapping the <strong>Speak</strong> option asks your permission to use the microphone, then listens and shows a live in-app mic animation while you talk. If you decline microphone permission, or you're on a device where voice input isn't available, you can still type your entry — nothing about AI parsing requires voice.</p>
+    <p>While you're speaking, your phone's own speech-recognition service (typically Google's, and depending on your device this may run on-device or send audio to Google's servers to be transcribed) processes the audio and returns text to the app. That transcription step is governed by your phone's own settings and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> — not by us; we don't operate any speech-recognition service ourselves.</p>
     <div class="never-box">
       <svg class="glyph" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4Z" stroke="currentColor" stroke-width="1.6"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3m-2.5 0h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="3" y1="21" x2="21" y2="3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <p>The app does not request microphone permission and does not record or transmit audio in this version. If real speech-to-text is added in a future update, this policy will be updated first, and it will describe exactly what's recorded and where it's processed.</p>
+      <p>The app itself never records, stores, or transmits the raw audio — it's used in the moment to produce text, then discarded. Only the resulting text continues on, treated exactly like anything you'd typed yourself, including being sent for AI parsing (see the next section).</p>
     </div>
   </section>
 
   <section id="parsing">
-    <h2><span class="num">04</span>On-device AI parsing</h2>
-    <p>When you type something like <em>"Spent 200 on chai"</em>, the app understands it using a rule-based parser that runs entirely on your device. Your entry is never sent to an external AI service, cloud API, or any server to be interpreted — the parsing happens locally, the same way a calculator works locally.</p>
+    <h2><span class="num">04</span>AI parsing</h2>
+    <p>When you type or speak something like <em>"Spent 200 on chai"</em>, the app understands it and pre-fills a transaction — amount, category, and so on — for you to review before anything is saved. Here's exactly what happens to make that work:</p>
+    <ol>
+      <li>The text of that one entry (what you typed, or what your phone's speech-recognition service transcribed — never audio) is sent from your phone to a small backend we run.</li>
+      <li>That backend forwards the text to Google's Gemini API, which interprets it and sends back a structured result (amount, category, type, and so on).</li>
+      <li>Our backend passes that result straight back to your phone. It does not store your entry text or the result — each request is processed and discarded, not logged or retained by us.</li>
+    </ol>
+    <p><strong>What's sent is only the text of that single entry</strong> — never your saved transaction history, never your name, email, or any other identifying information. Nothing about the request requires an account or ties it to you personally.</p>
+    <p>Google's own handling of text sent to its Gemini API is governed by <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google's Gemini API Additional Terms of Service</a> — not by us. Our backend's hosting provider (Vercel) may retain ordinary infrastructure-level logs (like IP address and timestamp) for a limited time as part of its own standard operations, the same as most web infrastructure — that's Vercel's general practice, not something we configure to store your entries.</p>
+    <p>Prefer none of this? <strong>Manual Entry</strong> is a simple form that skips AI parsing entirely — nothing you type there ever leaves your device.</p>
+    <p>If AI parsing can't be reached (no connection, or the service is briefly unavailable), the app says so plainly and points you to Manual Entry rather than guessing at what you meant — it doesn't fall back to a lower-quality "best guess" that pretends to understand you.</p>
   </section>
 
   <section id="export">
@@ -412,8 +424,9 @@
       <table>
         <tr><th>Permission</th><th>What it's used for</th></tr>
         <tr><td>Storage / files</td><td>Only when you tap Export or Import in Settings, to read or write the backup file you chose</td></tr>
-        <tr><td>Internet</td><td>Powers the app's Online/Offline status badge — checking connectivity does not send any of your data anywhere</td></tr>
+        <tr><td>Internet</td><td>Powers the app's Online/Offline status badge, and sends an entry's text off-device when you use AI parsing (see section 4) — everything else (your saved transactions, people, settings) never uses this permission to leave the device</td></tr>
         <tr><td>Vibrate</td><td>Haptic feedback on taps and confirmations</td></tr>
+        <tr><td>Microphone</td><td>Requested when you tap the <strong>Speak</strong> option, to power in-app voice input — see "Voice input &amp; the mic" above. Declining it doesn't block the app; you can still type your entry</td></tr>
       </table>
     </div>
   </section>
@@ -425,9 +438,10 @@
       <li>No analytics or usage tracking</li>
       <li>No crash reporting services</li>
       <li>No advertising or ad networks</li>
-      <li>No third-party SDKs that transmit your data anywhere</li>
+      <li>No third-party SDKs bundled into the app itself</li>
     </ul>
     <p>There is nothing running in the background collecting information about how you use the app.</p>
+    <p>The one exception, already covered in full in <a href="#parsing">section 4</a>: using AI parsing sends the text of that one entry to our own backend, which forwards it to <strong>Google's Gemini API</strong> to be interpreted, and to <strong>Vercel</strong> (our backend's hosting provider) as ordinary infrastructure. Neither receives your saved transaction history, your name, or any other identifying information — just that one entry's text, processed and not stored.</p>
   </section>
 
   <section id="retention">
@@ -442,16 +456,11 @@
 
   <section id="children">
     <h2><span class="num">09</span>Children's privacy</h2>
-    <p>AI Expense Tracker isn't directed at children and isn't designed to appeal specifically to them. Since the app collects no data from anyone, it collects no data from children either.</p>
-  </section>
-
-  <section id="changes">
-    <h2><span class="num">10</span>Changes to this policy</h2>
-    <p>If this policy changes — for example, if a future update adds a feature that changes how data is handled — the "last updated" date at the top of this page will change, and the update will be described here in plain language before it ships.</p>
+    <p>AI Expense Tracker isn't directed at children and isn't designed to appeal specifically to them. The app doesn't ask for, collect, or store anything that identifies a user of any age — that's true for children the same as everyone else.</p>
   </section>
 
   <section id="contact">
-    <h2><span class="num">11</span>Contact</h2>
+    <h2><span class="num">10</span>Contact</h2>
     <p>Questions about this policy or how the app works? Reach the developer directly:</p>
     <p><a href="mailto:santkabirtech@gmail.com">santkabirtech@gmail.com</a></p>
   </section>
